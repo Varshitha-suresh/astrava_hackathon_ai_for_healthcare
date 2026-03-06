@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of MindWELL",
+  "description": "AI-Powered Insights for Mental Wellness. A comprehensive platform for student mental health assessment, tracking, and support.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
